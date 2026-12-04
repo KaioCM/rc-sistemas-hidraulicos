@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rcsistemashidraulicos.com.br/sitemap.xml
